@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "foam.foam-vscode",
+    "bierner.markdown-mermaid",
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+    "hediet.vscode-drawio",
+    "pomdtr.excalidraw-editor"
+  ]
+}

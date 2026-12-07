@@ -1,0 +1,13 @@
+L1 cache reference = 1 ns (nanosecond)
+Main memory (RAM) reference = 100ns
+Mutex lock/unlock (uncontended) = 20ns
+NVMe SSD random 4 KB read = 50-100 µs (microsecond)
+Compress 1 KB (Snappy/LZ4) = 2-5 µs
+Send 1 KB over 10 Gbps LAN = 10-50 µs
+Round trip within same datacenter = 0.5ms (milisecond)
+Read 1 MB sequentially from RAM = 50-100 µs (0.05-0.1ms)
+Read 1 MB sequentially from NVMe SSD = 0.3ms-1ms
+Spinning HDD seek (legacy/cold storage) = 10ms
+Cross-region RTT (US East ↔ US West) = 60-75ms
+Cross-continent RTT (US ↔ Europe) = 80-150ms
+Global round trip (US ↔ Asia/Australia) = 150-250ms

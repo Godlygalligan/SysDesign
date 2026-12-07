@@ -1,0 +1,21 @@
+{
+  "foam.edit.linkReferenceDefinitions": "withoutExtensions",
+  "foam.files.ignore": [
+    ".git/**",
+    ".vscode/**"
+  ],
+  "foam.graph.style": {
+    "background": "#111827",
+    "fontSize": 12,
+    "highlightedForeground": "#f9fafb",
+    "node": {
+      "note": "#38bdf8",
+      "placeholder": "#f43f5e",
+      "tag": "#a78bfa"
+    }
+  },
+  "markdown.preview.breaks": false,
+  "markdown.preview.linkify": true,
+  "editor.wordWrap": "on",
+  "files.trimTrailingWhitespace": true
+}

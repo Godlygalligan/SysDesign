@@ -1,0 +1,13 @@
+NIC = Network Interface Card
+RTT = Round Trip Time
+HDD = Hard Disk Drive
+RPC = Remote Procedure Call
+Mutex Lock = Mutual Exclusion Lock, only allows one program to access a resource at a Time
+QPS = Queries Per Second
+RTS = Requests Per Second
+IOPS = Input/Output Operations Per Second, the cap of operations per second a disk can handle
+NIC PPS = NIC Pulses per Second
+PPS = Packets Per Second
+Gbps = Gigbits per second (/10 for Gigabytes per second)
+WAL = Write-Ahead Logging, writes are written here before the database syncs it at a checkpoint
+fsync = System call, can be used with WAL to force the write to the hard drive so the data can survive a failure
